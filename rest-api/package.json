@@ -1,0 +1,7 @@
+{
+  "name": "tanach-gematria-api",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": { "start": "node server.js" }
+}

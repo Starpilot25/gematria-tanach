@@ -1,0 +1,5 @@
+node_modules/
+.vercel/
+.env*
+# unpacked database; the .gz next to it is the one that ships
+rest-api/data/tanach.db

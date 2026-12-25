@@ -1,0 +1,8 @@
+{
+  "name": "gematria-indexer",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "build": "node build.js" },
+  "dependencies": { "@hebcal/core": "6.17.2", "@hebcal/leyning": "10.1.1", "morphhb": "2.0.2" }
+}

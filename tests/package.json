@@ -1,0 +1,6 @@
+{
+  "name": "gematria-tests",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test --test-concurrency=1" }
+}
