@@ -4,8 +4,8 @@ Every verse of Tanach, and every 1-, 2- and 3-word sequence in it, indexed by ge
 
 | | |
 |---|---|
-| MCP server | `https://YOUR-MCP.vercel.app/mcp` |
-| REST API | `https://YOUR-API.vercel.app` |
+| MCP server | `https://gematria-tanach-db9p.vercel.app/mcp` |
+| REST API | `https://gematria-tanach.vercel.app` |
 | Key for both | `Authorization: Bearer MCON_368` |
 
 ```
@@ -98,7 +98,7 @@ All requests are `GET` and need the key.
 `method`: `standard`, `gadol`, `ordinal`, `reduced`, `atbash`. `unit`: `word`, `pair`, `triple`, `verse`. `section`: `torah`, `neviim`, `ketuvim`.
 
 ```bash
-curl -G https://YOUR-API.vercel.app/lookup \
+curl -G https://gematria-tanach.vercel.app/lookup \
   -H "Authorization: Bearer MCON_368" --data-urlencode "q=משיח"
 ```
 
@@ -114,7 +114,7 @@ The two services are two Vercel projects made from this one repository.
 
 1. **API:** import the repository and set Root Directory to `rest-api`. Deploy.
 2. **MCP server:** import the repository again and set Root Directory to `mcp-server`. Add the environment variable `API_URL` with the API's production URL. Deploy.
-3. **Claude:** add a custom connector with the URL `https://YOUR-MCP.vercel.app/mcp`, choose API key as the sign-in method, and enter `MCON_368`.
+3. **Claude:** add a custom connector with the URL `https://gematria-tanach-db9p.vercel.app/mcp`, choose API key as the sign-in method, and enter `MCON_368`.
 
 The database is a read-only SQLite file, deployed with the API as `rest-api/data/tanach.db.gz`. The first request after a quiet period unpacks it, which takes about a second.
 
